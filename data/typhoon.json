@@ -1,9 +1,9 @@
 {
  "errors": [],
  "fetch_ok": true,
- "generated": "2026-12-16T21:24:29Z",
+ "generated": "2026-12-17T01:55:40Z",
  "gone": [],
- "last_attempt": "2026-12-16T21:24:29Z",
+ "last_attempt": "2026-12-17T01:55:40Z",
  "others": [],
  "others_source": "GDACS (JRC/European Commission), aggregating several agencies",
  "pressure": {
@@ -620,223 +620,223 @@
   "model": "ECMWF IFS via Open-Meteo",
   "places": {
    "alorsetar": {
-    "change24": 0.7,
-    "hpa": 1009.0,
-    "rain24": 6.4,
-    "rainmax": 1.5,
-    "valid": "2026-12-16T21:00Z"
+    "change24": 0.9,
+    "hpa": 1010.6,
+    "rain24": 7.1,
+    "rainmax": 1.9,
+    "valid": "2026-12-17T01:00Z"
    },
    "bintulu": {
-    "change24": -0.1,
-    "hpa": 1008.0,
-    "rain24": 19.8,
-    "rainmax": 2.9,
-    "valid": "2026-12-16T21:00Z"
+    "change24": 0.2,
+    "hpa": 1010.5,
+    "rain24": 13.6,
+    "rainmax": 1.6,
+    "valid": "2026-12-17T01:00Z"
    },
    "danang": {
-    "change24": -0.8,
-    "hpa": 1013.2,
-    "rain24": 2.6,
-    "rainmax": 0.3,
-    "valid": "2026-12-16T21:00Z"
+    "change24": -0.4,
+    "hpa": 1015.2,
+    "rain24": 1.3,
+    "rainmax": 0.2,
+    "valid": "2026-12-17T01:00Z"
    },
    "guangzhou": {
-    "change24": -0.6,
-    "hpa": 1020.4,
-    "rain24": 0.6,
-    "rainmax": 0.1,
-    "valid": "2026-12-16T21:00Z"
+    "change24": -0.1,
+    "hpa": 1022.5,
+    "rain24": 0.0,
+    "rainmax": 0.0,
+    "valid": "2026-12-17T01:00Z"
    },
    "haikou": {
-    "change24": -0.3,
-    "hpa": 1015.5,
-    "rain24": 2.2,
+    "change24": 0.2,
+    "hpa": 1017.6,
+    "rain24": 1.9,
     "rainmax": 0.2,
-    "valid": "2026-12-16T21:00Z"
+    "valid": "2026-12-17T01:00Z"
    },
    "hongkong": {
-    "change24": -0.8,
-    "hpa": 1018.5,
-    "rain24": 0.3,
-    "rainmax": 0.1,
-    "valid": "2026-12-16T21:00Z"
+    "change24": -0.7,
+    "hpa": 1020.0,
+    "rain24": 4.8,
+    "rainmax": 4.6,
+    "valid": "2026-12-17T01:00Z"
    },
    "ipoh": {
-    "change24": 0.9,
-    "hpa": 1009.2,
-    "rain24": 7.0,
-    "rainmax": 1.1,
-    "valid": "2026-12-16T21:00Z"
+    "change24": 1.3,
+    "hpa": 1011.0,
+    "rain24": 10.5,
+    "rainmax": 2.9,
+    "valid": "2026-12-17T01:00Z"
    },
    "jb": {
-    "change24": 0.0,
-    "hpa": 1008.2,
-    "rain24": 20.0,
-    "rainmax": 2.0,
-    "valid": "2026-12-16T21:00Z"
+    "change24": 1.2,
+    "hpa": 1011.4,
+    "rain24": 22.5,
+    "rainmax": 2.4,
+    "valid": "2026-12-17T01:00Z"
    },
    "kagoshima": {
-    "change24": -4.0,
-    "hpa": 1018.9,
-    "rain24": 1.9,
-    "rainmax": 0.4,
-    "valid": "2026-12-16T21:00Z"
+    "change24": -2.5,
+    "hpa": 1021.2,
+    "rain24": 0.6,
+    "rainmax": 0.2,
+    "valid": "2026-12-17T01:00Z"
    },
    "kaohsiung": {
-    "change24": -1.4,
-    "hpa": 1017.2,
-    "rain24": 0.1,
-    "rainmax": 0.0,
-    "valid": "2026-12-16T21:00Z"
+    "change24": -1.2,
+    "hpa": 1018.5,
+    "rain24": 1.6,
+    "rainmax": 0.4,
+    "valid": "2026-12-17T01:00Z"
    },
    "kb": {
-    "change24": -0.3,
-    "hpa": 1009.4,
-    "rain24": 7.0,
-    "rainmax": 0.8,
-    "valid": "2026-12-16T21:00Z"
+    "change24": 0.9,
+    "hpa": 1011.4,
+    "rain24": 5.8,
+    "rainmax": 0.4,
+    "valid": "2026-12-17T01:00Z"
    },
    "kk": {
-    "change24": -0.5,
-    "hpa": 1008.2,
-    "rain24": 3.4,
-    "rainmax": 0.5,
-    "valid": "2026-12-16T21:00Z"
+    "change24": -0.1,
+    "hpa": 1010.2,
+    "rain24": 2.8,
+    "rainmax": 0.6,
+    "valid": "2026-12-17T01:00Z"
    },
    "kl": {
-    "change24": 0.3,
-    "hpa": 1009.3,
-    "rain24": 6.8,
-    "rainmax": 0.9,
-    "valid": "2026-12-16T21:00Z"
+    "change24": 0.5,
+    "hpa": 1011.2,
+    "rain24": 8.8,
+    "rainmax": 1.3,
+    "valid": "2026-12-17T01:00Z"
    },
    "kt": {
-    "change24": -0.3,
-    "hpa": 1009.2,
-    "rain24": 10.3,
-    "rainmax": 1.1,
-    "valid": "2026-12-16T21:00Z"
+    "change24": 0.7,
+    "hpa": 1011.2,
+    "rain24": 13.5,
+    "rainmax": 2.1,
+    "valid": "2026-12-17T01:00Z"
    },
    "kuantan": {
-    "change24": -0.6,
-    "hpa": 1008.6,
-    "rain24": 4.9,
-    "rainmax": 0.6,
-    "valid": "2026-12-16T21:00Z"
+    "change24": 0.8,
+    "hpa": 1011.0,
+    "rain24": 14.7,
+    "rainmax": 2.3,
+    "valid": "2026-12-17T01:00Z"
    },
    "kuching": {
-    "change24": -0.3,
-    "hpa": 1008.0,
-    "rain24": 23.0,
-    "rainmax": 2.7,
-    "valid": "2026-12-16T21:00Z"
+    "change24": 0.5,
+    "hpa": 1010.9,
+    "rain24": 20.1,
+    "rainmax": 2.1,
+    "valid": "2026-12-17T01:00Z"
    },
    "manila": {
-    "change24": -0.9,
-    "hpa": 1012.4,
-    "rain24": 1.8,
-    "rainmax": 0.3,
-    "valid": "2026-12-16T21:00Z"
+    "change24": -0.2,
+    "hpa": 1014.5,
+    "rain24": 2.9,
+    "rainmax": 0.4,
+    "valid": "2026-12-17T01:00Z"
    },
    "melaka": {
-    "change24": 0.2,
-    "hpa": 1008.7,
-    "rain24": 17.7,
-    "rainmax": 2.1,
-    "valid": "2026-12-16T21:00Z"
+    "change24": 0.5,
+    "hpa": 1010.9,
+    "rain24": 22.7,
+    "rainmax": 3.1,
+    "valid": "2026-12-17T01:00Z"
    },
    "miri": {
-    "change24": -0.3,
-    "hpa": 1007.7,
-    "rain24": 3.6,
-    "rainmax": 0.4,
-    "valid": "2026-12-16T21:00Z"
+    "change24": -0.1,
+    "hpa": 1009.6,
+    "rain24": 5.6,
+    "rainmax": 1.2,
+    "valid": "2026-12-17T01:00Z"
    },
    "naha": {
-    "change24": -0.9,
-    "hpa": 1020.3,
-    "rain24": 1.0,
-    "rainmax": 0.2,
-    "valid": "2026-12-16T21:00Z"
+    "change24": 0.3,
+    "hpa": 1022.0,
+    "rain24": 7.1,
+    "rainmax": 1.2,
+    "valid": "2026-12-17T01:00Z"
    },
    "penang": {
-    "change24": 0.9,
-    "hpa": 1009.0,
-    "rain24": 10.3,
-    "rainmax": 1.7,
-    "valid": "2026-12-16T21:00Z"
+    "change24": 1.1,
+    "hpa": 1010.7,
+    "rain24": 11.0,
+    "rainmax": 2.4,
+    "valid": "2026-12-17T01:00Z"
    },
    "raub": {
-    "change24": 0.1,
-    "hpa": 1011.4,
-    "rain24": 9.4,
-    "rainmax": 2.2,
-    "valid": "2026-12-16T21:00Z"
+    "change24": 0.5,
+    "hpa": 1013.2,
+    "rain24": 11.6,
+    "rainmax": 1.9,
+    "valid": "2026-12-17T01:00Z"
    },
    "sandakan": {
-    "change24": -0.7,
-    "hpa": 1009.2,
-    "rain24": 2.9,
-    "rainmax": 0.3,
-    "valid": "2026-12-16T21:00Z"
+    "change24": 0.1,
+    "hpa": 1011.3,
+    "rain24": 5.5,
+    "rainmax": 1.1,
+    "valid": "2026-12-17T01:00Z"
    },
    "sanya": {
-    "change24": -1.3,
-    "hpa": 1013.6,
+    "change24": -0.4,
+    "hpa": 1015.8,
     "rain24": 0.2,
     "rainmax": 0.0,
-    "valid": "2026-12-16T21:00Z"
+    "valid": "2026-12-17T01:00Z"
    },
    "seremban": {
-    "change24": 0.2,
-    "hpa": 1009.3,
-    "rain24": 8.4,
-    "rainmax": 1.4,
-    "valid": "2026-12-16T21:00Z"
+    "change24": 0.5,
+    "hpa": 1011.3,
+    "rain24": 12.5,
+    "rainmax": 2.3,
+    "valid": "2026-12-17T01:00Z"
    },
    "sibu": {
-    "change24": -0.6,
-    "hpa": 1007.6,
-    "rain24": 14.6,
-    "rainmax": 1.5,
-    "valid": "2026-12-16T21:00Z"
+    "change24": 0.9,
+    "hpa": 1010.9,
+    "rain24": 9.2,
+    "rainmax": 1.4,
+    "valid": "2026-12-17T01:00Z"
    },
    "taipei": {
-    "change24": -1.7,
-    "hpa": 1019.2,
-    "rain24": 4.0,
-    "rainmax": 0.5,
-    "valid": "2026-12-16T21:00Z"
+    "change24": 0.6,
+    "hpa": 1021.5,
+    "rain24": 11.0,
+    "rainmax": 0.9,
+    "valid": "2026-12-17T01:00Z"
    },
    "tawau": {
-    "change24": -0.7,
-    "hpa": 1008.8,
-    "rain24": 18.0,
-    "rainmax": 4.2,
-    "valid": "2026-12-16T21:00Z"
+    "change24": 0.7,
+    "hpa": 1011.7,
+    "rain24": 16.4,
+    "rainmax": 2.7,
+    "valid": "2026-12-17T01:00Z"
    },
    "tokyo": {
-    "change24": -4.5,
-    "hpa": 1022.4,
-    "rain24": 17.6,
-    "rainmax": 3.1,
-    "valid": "2026-12-16T21:00Z"
+    "change24": -8.6,
+    "hpa": 1019.1,
+    "rain24": 17.8,
+    "rainmax": 3.5,
+    "valid": "2026-12-17T01:00Z"
    },
    "triang": {
-    "change24": -0.3,
-    "hpa": 1008.8,
-    "rain24": 10.3,
-    "rainmax": 1.8,
-    "valid": "2026-12-16T21:00Z"
+    "change24": 0.6,
+    "hpa": 1010.9,
+    "rain24": 9.6,
+    "rainmax": 1.2,
+    "valid": "2026-12-17T01:00Z"
    }
   },
-  "time": "2026-12-16T21:24Z"
+  "time": "2026-12-17T01:55Z"
  },
  "source": "Japan Meteorological Agency — RSMC Tokyo Typhoon Center",
  "source_url": "https://www.jma.go.jp/bosai/map.html#contents=typhoon",
  "squall": {
   "app_url": "https://stanleywoosweeleong.github.io/SumatraSquall/",
-  "at": "2026-12-16T21:25:34Z",
+  "at": "2026-12-17T01:55:43Z",
   "empty": [],
   "levels": [
    [
@@ -865,8 +865,8 @@
    {
     "blocked": null,
     "earliest": {
-     "at": "2026-12-16T21:00:00Z",
-     "id": "bpahat"
+     "at": "2026-12-16T19:00:00Z",
+     "id": "jb"
     },
     "gate": true,
     "lacking": [],
@@ -875,30 +875,30 @@
     "missing": [],
     "parts": {
      "cape": {
-      "cape": 2200,
+      "cape": 2340,
       "pts": 15,
       "score": 1,
       "w": 15
      },
      "conv": {
-      "conv": 0.66,
-      "pts": 6.6,
-      "score": 0.33,
+      "conv": 0.84,
+      "pts": 8.4,
+      "score": 0.42,
       "w": 20
      },
      "gust": {
       "at": "2026-12-17T02:00:00Z",
-      "kmh": 26,
+      "kmh": 25,
       "pts": 0,
       "score": 0,
-      "town": "melaka",
+      "town": "muar",
       "w": 15
      },
      "rain": {
-      "frac": 0.31,
-      "max": 8.9,
-      "pts": 15.3,
-      "score": 0.76,
+      "frac": 0.42,
+      "max": 10,
+      "pts": 20,
+      "score": 1,
       "w": 20
      },
      "season": {
@@ -908,7 +908,7 @@
       "w": 5
      },
      "steer": {
-      "from": 72,
+      "from": 73,
       "ms": 6,
       "pts": 0,
       "score": 0,
@@ -928,7 +928,7 @@
      },
      "bentong": {
       "first": null,
-      "gust": 12,
+      "gust": 14,
       "lag": {
        "upwind": true
       },
@@ -936,24 +936,24 @@
       "rain": 0
      },
      "bintulu": {
-      "first": "2026-12-16T21:00:00Z",
-      "gust": 13,
+      "first": "2026-12-16T22:00:00Z",
+      "gust": 17,
       "lag": null,
-      "max": 2.4,
-      "rain": 4.2
+      "max": 4.2,
+      "rain": 7.4
      },
      "bpahat": {
-      "first": "2026-12-16T21:00:00Z",
-      "gust": 22,
+      "first": null,
+      "gust": 16,
       "lag": {
        "upwind": true
       },
-      "max": 2.7,
-      "rain": 7.1
+      "max": 1.9,
+      "rain": 4.4
      },
      "ipoh": {
       "first": null,
-      "gust": 14,
+      "gust": 13,
       "lag": {
        "upwind": true
       },
@@ -961,24 +961,24 @@
       "rain": 0.1
      },
      "jb": {
-      "first": "2026-12-16T23:00:00Z",
-      "gust": 16,
+      "first": "2026-12-16T19:00:00Z",
+      "gust": 22,
       "lag": {
        "upwind": true
       },
-      "max": 2.1,
-      "rain": 11.8
+      "max": 3.6,
+      "rain": 18
      },
      "kk": {
-      "first": "2026-12-16T20:00:00Z",
-      "gust": 22,
+      "first": null,
+      "gust": 18,
       "lag": null,
-      "max": 2.5,
-      "rain": 2.9
+      "max": 0.1,
+      "rain": 0.2
      },
      "kl": {
       "first": null,
-      "gust": 11,
+      "gust": 13,
       "lag": {
        "upwind": true
       },
@@ -987,7 +987,7 @@
      },
      "klang": {
       "first": null,
-      "gust": 17,
+      "gust": 18,
       "lag": {
        "upwind": true
       },
@@ -1000,15 +1000,15 @@
       "lag": {
        "upwind": true
       },
-      "max": 1.4,
-      "rain": 3.2
+      "max": 0.9,
+      "rain": 1.4
      },
      "kuching": {
       "first": "2026-12-17T01:00:00Z",
       "gust": 19,
       "lag": null,
-      "max": 5.2,
-      "rain": 9.6
+      "max": 2.1,
+      "rain": 5.1
      },
      "labuan": {
       "first": null,
@@ -1019,41 +1019,41 @@
      },
      "lumut": {
       "first": null,
-      "gust": 12,
+      "gust": 13,
       "lag": {
        "upwind": true
       },
       "max": 0.3,
-      "rain": 0.8
+      "rain": 1
      },
      "melaka": {
       "first": null,
-      "gust": 26,
+      "gust": 25,
       "lag": {
        "upwind": true
       },
-      "max": 0.5,
-      "rain": 0.9
+      "max": 0,
+      "rain": 0
      },
      "miri": {
       "first": null,
       "gust": 23,
       "lag": null,
       "max": 0.2,
-      "rain": 0.3
+      "rain": 0.2
      },
      "muar": {
       "first": null,
-      "gust": 26,
+      "gust": 25,
       "lag": {
        "upwind": true
       },
-      "max": 0.5,
-      "rain": 1.3
+      "max": 0.4,
+      "rain": 0.6
      },
      "pd": {
       "first": null,
-      "gust": 21,
+      "gust": 23,
       "lag": {
        "upwind": true
       },
@@ -1062,12 +1062,12 @@
      },
      "penang": {
       "first": null,
-      "gust": 19,
+      "gust": 22,
       "lag": {
        "upwind": true
       },
-      "max": 0.3,
-      "rain": 0.5
+      "max": 0.1,
+      "rain": 0.1
      },
      "raub": {
       "first": null,
@@ -1080,46 +1080,46 @@
      },
      "sandakan": {
       "first": null,
-      "gust": 34,
+      "gust": 27,
       "lag": null,
-      "max": 1,
-      "rain": 5.1
+      "max": 0.7,
+      "rain": 2.9
      },
      "segamat": {
-      "first": "2026-12-17T00:00:00Z",
-      "gust": 21,
+      "first": "2026-12-17T01:00:00Z",
+      "gust": 13,
       "lag": {
        "upwind": true
       },
-      "max": 2.3,
-      "rain": 3
+      "max": 2.5,
+      "rain": 5.8
      },
      "seremban": {
       "first": null,
-      "gust": 16,
+      "gust": 13,
       "lag": {
        "upwind": true
       },
-      "max": 0,
-      "rain": 0
+      "max": 0.1,
+      "rain": 0.1
      },
      "sibu": {
-      "first": null,
-      "gust": 19,
+      "first": "2026-12-16T22:00:00Z",
+      "gust": 21,
       "lag": null,
-      "max": 1.8,
-      "rain": 5.8
+      "max": 2.1,
+      "rain": 3.8
      },
      "tawau": {
       "first": null,
-      "gust": 31,
+      "gust": 23,
       "lag": null,
-      "max": 0.9,
-      "rain": 2.2
+      "max": 1,
+      "rain": 2.9
      },
      "temerloh": {
       "first": null,
-      "gust": 17,
+      "gust": 13,
       "lag": {
        "upwind": true
       },
@@ -1128,29 +1128,29 @@
      },
      "tintan": {
       "first": null,
-      "gust": 15,
+      "gust": 16,
       "lag": {
        "upwind": true
       },
-      "max": 0.1,
-      "rain": 0.1
+      "max": 0.2,
+      "rain": 0.4
      },
      "triang": {
       "first": null,
-      "gust": 14,
+      "gust": 13,
       "lag": {
        "upwind": true
       },
-      "max": 0.1,
-      "rain": 0.1
+      "max": 0.2,
+      "rain": 0.2
      }
     }
    },
    {
     "blocked": null,
     "earliest": {
-     "at": "2026-12-18T00:00:00Z",
-     "id": "jb"
+     "at": "2026-12-17T19:00:00Z",
+     "id": "melaka"
     },
     "gate": true,
     "lacking": [],
@@ -1159,28 +1159,28 @@
     "missing": [],
     "parts": {
      "cape": {
-      "cape": 2100,
-      "pts": 15,
-      "score": 1,
+      "cape": 1910,
+      "pts": 14.1,
+      "score": 0.94,
       "w": 15
      },
      "conv": {
-      "conv": 0.42,
-      "pts": 4.2,
-      "score": 0.21,
+      "conv": 0.4,
+      "pts": 4,
+      "score": 0.2,
       "w": 20
      },
      "gust": {
       "at": "2026-12-18T02:00:00Z",
-      "kmh": 28,
+      "kmh": 23,
       "pts": 0,
       "score": 0,
       "town": "melaka",
       "w": 15
      },
      "rain": {
-      "frac": 0.64,
-      "max": 4.9,
+      "frac": 0.72,
+      "max": 5.5,
       "pts": 20,
       "score": 1,
       "w": 20
@@ -1192,8 +1192,8 @@
       "w": 5
      },
      "steer": {
-      "from": 90,
-      "ms": 4.3,
+      "from": 84,
+      "ms": 3.8,
       "pts": 0,
       "score": 0,
       "w": 25
@@ -1212,50 +1212,50 @@
      },
      "bentong": {
       "first": null,
-      "gust": 14,
+      "gust": 13,
+      "lag": {
+       "upwind": true
+      },
+      "max": 0.3,
+      "rain": 0.6
+     },
+     "bintulu": {
+      "first": null,
+      "gust": 20,
+      "lag": null,
+      "max": 0.4,
+      "rain": 0.5
+     },
+     "bpahat": {
+      "first": "2026-12-17T23:00:00Z",
+      "gust": 21,
+      "lag": {
+       "upwind": true
+      },
+      "max": 3.6,
+      "rain": 8.9
+     },
+     "ipoh": {
+      "first": null,
+      "gust": 12,
       "lag": {
        "upwind": true
       },
       "max": 0,
       "rain": 0
      },
-     "bintulu": {
-      "first": null,
-      "gust": 19,
-      "lag": null,
-      "max": 0.3,
-      "rain": 0.4
-     },
-     "bpahat": {
-      "first": "2026-12-18T01:00:00Z",
-      "gust": 18,
-      "lag": {
-       "upwind": true
-      },
-      "max": 3.3,
-      "rain": 6
-     },
-     "ipoh": {
-      "first": null,
-      "gust": 14,
-      "lag": {
-       "upwind": true
-      },
-      "max": 0.4,
-      "rain": 0.6
-     },
      "jb": {
-      "first": "2026-12-18T00:00:00Z",
-      "gust": 14,
+      "first": "2026-12-17T23:00:00Z",
+      "gust": 16,
       "lag": {
        "upwind": true
       },
-      "max": 2.3,
-      "rain": 5.2
+      "max": 3.6,
+      "rain": 9.9
      },
      "kk": {
       "first": null,
-      "gust": 17,
+      "gust": 16,
       "lag": null,
       "max": 0,
       "rain": 0
@@ -1266,140 +1266,140 @@
       "lag": {
        "upwind": true
       },
-      "max": 0,
-      "rain": 0
+      "max": 0.1,
+      "rain": 0.3
      },
      "klang": {
       "first": null,
-      "gust": 14,
+      "gust": 13,
       "lag": {
        "upwind": true
       },
-      "max": 0.5,
-      "rain": 0.9
+      "max": 0.1,
+      "rain": 0.4
      },
      "kuantan": {
-      "first": "2026-12-17T22:00:00Z",
+      "first": null,
       "gust": 22,
       "lag": {
        "upwind": true
       },
-      "max": 2.5,
-      "rain": 6.3
+      "max": 1.7,
+      "rain": 5.5
      },
      "kuching": {
-      "first": "2026-12-17T21:00:00Z",
-      "gust": 15,
+      "first": "2026-12-17T22:00:00Z",
+      "gust": 21,
       "lag": null,
-      "max": 5.1,
-      "rain": 9.7
+      "max": 4.5,
+      "rain": 7.8
      },
      "labuan": {
       "first": null,
-      "gust": 38,
+      "gust": 34,
       "lag": null,
       "max": 0,
       "rain": 0
      },
      "lumut": {
-      "first": null,
-      "gust": 15,
+      "first": "2026-12-17T21:00:00Z",
+      "gust": 14,
       "lag": {
        "upwind": true
       },
-      "max": 1.4,
-      "rain": 2.5
+      "max": 3.7,
+      "rain": 6.6
      },
      "melaka": {
-      "first": null,
-      "gust": 28,
+      "first": "2026-12-17T19:00:00Z",
+      "gust": 23,
       "lag": {
        "upwind": true
       },
-      "max": 0.8,
-      "rain": 4.4
+      "max": 4,
+      "rain": 13.8
      },
      "miri": {
       "first": null,
-      "gust": 22,
+      "gust": 17,
       "lag": null,
       "max": 0,
       "rain": 0
      },
      "muar": {
-      "first": "2026-12-18T01:00:00Z",
-      "gust": 26,
+      "first": "2026-12-17T19:00:00Z",
+      "gust": 21,
       "lag": {
        "upwind": true
       },
-      "max": 2,
-      "rain": 4.8
+      "max": 4.2,
+      "rain": 12.8
      },
      "pd": {
-      "first": null,
-      "gust": 17,
-      "lag": {
-       "upwind": true
-      },
-      "max": 1.2,
-      "rain": 3.6
-     },
-     "penang": {
-      "first": null,
-      "gust": 17,
-      "lag": {
-       "upwind": true
-      },
-      "max": 0.2,
-      "rain": 0.2
-     },
-     "raub": {
       "first": null,
       "gust": 20,
       "lag": {
        "upwind": true
       },
-      "max": 0,
-      "rain": 0
+      "max": 0.7,
+      "rain": 2.5
+     },
+     "penang": {
+      "first": null,
+      "gust": 13,
+      "lag": {
+       "upwind": true
+      },
+      "max": 0.5,
+      "rain": 0.6
+     },
+     "raub": {
+      "first": null,
+      "gust": 18,
+      "lag": {
+       "upwind": true
+      },
+      "max": 0.2,
+      "rain": 0.4
      },
      "sandakan": {
       "first": null,
-      "gust": 21,
+      "gust": 17,
       "lag": null,
-      "max": 0.3,
-      "rain": 2
+      "max": 0.5,
+      "rain": 2.1
      },
      "segamat": {
       "first": null,
-      "gust": 14,
+      "gust": 21,
       "lag": {
        "upwind": true
       },
-      "max": 1.7,
-      "rain": 5.8
+      "max": 1.6,
+      "rain": 7.7
      },
      "seremban": {
       "first": null,
-      "gust": 12,
+      "gust": 22,
       "lag": {
        "upwind": true
       },
-      "max": 0.4,
-      "rain": 1.7
+      "max": 1,
+      "rain": 2.3
      },
      "sibu": {
       "first": null,
-      "gust": 17,
+      "gust": 15,
       "lag": null,
-      "max": 0,
-      "rain": 0
+      "max": 0.2,
+      "rain": 0.4
      },
      "tawau": {
       "first": null,
-      "gust": 25,
+      "gust": 19,
       "lag": null,
-      "max": 0.2,
-      "rain": 0.2
+      "max": 0.1,
+      "rain": 0.1
      },
      "temerloh": {
       "first": null,
@@ -1407,26 +1407,26 @@
       "lag": {
        "upwind": true
       },
-      "max": 0.1,
-      "rain": 0.1
+      "max": 0.3,
+      "rain": 0.9
      },
      "tintan": {
       "first": null,
-      "gust": 13,
+      "gust": 12,
       "lag": {
        "upwind": true
       },
       "max": 0.5,
-      "rain": 1
+      "rain": 0.9
      },
      "triang": {
       "first": null,
-      "gust": 16,
+      "gust": 14,
       "lag": {
        "upwind": true
       },
-      "max": 0.1,
-      "rain": 0.1
+      "max": 0.5,
+      "rain": 1.7
      }
     }
    }
@@ -1673,43 +1673,43 @@
   ],
   "days": [
    {
-    "date": "2026-12-15",
-    "v": 4.3
-   },
-   {
     "date": "2026-12-16",
     "v": 1.3
    },
    {
     "date": "2026-12-17",
-    "v": 1.2
+    "v": 1.8
    },
    {
     "date": "2026-12-18",
-    "v": 0.2
+    "v": 0.7
    },
    {
     "date": "2026-12-19",
-    "v": -0.1
+    "v": 0.1
    },
    {
     "date": "2026-12-20",
-    "v": 7.8
+    "v": 9.0
    },
    {
     "date": "2026-12-21",
-    "v": 10.9
+    "v": 11.5
+   },
+   {
+    "date": "2026-12-22",
+    "v": 6.6
    }
   ],
   "e": 117.5,
   "lat": 15.0,
   "level": "925hPa",
   "model": "ecmwf_ifs025",
-  "now": 1.5,
+  "now": 1.8,
   "ref": "Chang, Harr & Chen (2005), Monthly Weather Review 133",
   "step": 0.5,
   "threshold": 8.0,
-  "time": "2026-12-16T21:25Z",
+  "time": "2026-12-17T01:55Z",
   "w": 110.0
  },
  "wind_averaging": "10-minute sustained"
