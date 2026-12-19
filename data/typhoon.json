@@ -1,11 +1,9 @@
 {
- "errors": [
-  "GDACS: <urlopen error timed out>"
- ],
+ "errors": [],
  "fetch_ok": true,
- "generated": "2026-12-19T15:12:00Z",
+ "generated": "2026-12-19T19:19:28Z",
  "gone": [],
- "last_attempt": "2026-12-19T15:12:00Z",
+ "last_attempt": "2026-12-19T19:19:28Z",
  "others": [],
  "others_source": "GDACS (JRC/European Commission), aggregating several agencies",
  "pressure": {
@@ -622,223 +620,223 @@
   "model": "ECMWF IFS via Open-Meteo",
   "places": {
    "alorsetar": {
-    "change24": 0.7,
-    "hpa": 1013.6,
+    "change24": 0.4,
+    "hpa": 1011.6,
     "rain24": 6.1,
     "rainmax": 1.7,
-    "valid": "2026-12-19T15:00Z"
+    "valid": "2026-12-19T19:00Z"
    },
    "bintulu": {
-    "change24": 1.1,
-    "hpa": 1013.6,
-    "rain24": 1.2,
+    "change24": 0.5,
+    "hpa": 1011.1,
+    "rain24": 1.8,
     "rainmax": 0.2,
-    "valid": "2026-12-19T15:00Z"
+    "valid": "2026-12-19T19:00Z"
    },
    "danang": {
-    "change24": 0.8,
-    "hpa": 1017.6,
-    "rain24": 56.7,
+    "change24": 1.3,
+    "hpa": 1016.6,
+    "rain24": 58.4,
     "rainmax": 10.7,
-    "valid": "2026-12-19T15:00Z"
+    "valid": "2026-12-19T19:00Z"
    },
    "guangzhou": {
-    "change24": 5.1,
-    "hpa": 1027.9,
+    "change24": 6.0,
+    "hpa": 1027.4,
     "rain24": 0.1,
     "rainmax": 0.0,
-    "valid": "2026-12-19T15:00Z"
+    "valid": "2026-12-19T19:00Z"
    },
    "haikou": {
-    "change24": 5.3,
-    "hpa": 1023.6,
-    "rain24": 1.3,
+    "change24": 5.6,
+    "hpa": 1022.7,
+    "rain24": 0.6,
     "rainmax": 0.2,
-    "valid": "2026-12-19T15:00Z"
+    "valid": "2026-12-19T19:00Z"
    },
    "hongkong": {
-    "change24": 4.2,
-    "hpa": 1024.1,
-    "rain24": 0.3,
+    "change24": 4.6,
+    "hpa": 1023.5,
+    "rain24": 0.2,
     "rainmax": 0.1,
-    "valid": "2026-12-19T15:00Z"
+    "valid": "2026-12-19T19:00Z"
    },
    "ipoh": {
-    "change24": 0.9,
-    "hpa": 1013.8,
-    "rain24": 19.9,
+    "change24": 0.8,
+    "hpa": 1012.2,
+    "rain24": 16.2,
     "rainmax": 2.2,
-    "valid": "2026-12-19T15:00Z"
+    "valid": "2026-12-19T19:00Z"
    },
    "jb": {
-    "change24": 0.9,
-    "hpa": 1013.8,
-    "rain24": 23.6,
+    "change24": 1.7,
+    "hpa": 1012.4,
+    "rain24": 19.5,
     "rainmax": 3.8,
-    "valid": "2026-12-19T15:00Z"
+    "valid": "2026-12-19T19:00Z"
    },
    "kagoshima": {
-    "change24": -5.1,
-    "hpa": 1020.4,
-    "rain24": 19.5,
+    "change24": -6.1,
+    "hpa": 1018.2,
+    "rain24": 14.0,
     "rainmax": 2.8,
-    "valid": "2026-12-19T15:00Z"
+    "valid": "2026-12-19T19:00Z"
    },
    "kaohsiung": {
     "change24": -0.3,
-    "hpa": 1018.2,
-    "rain24": 3.7,
+    "hpa": 1017.3,
+    "rain24": 1.8,
     "rainmax": 0.9,
-    "valid": "2026-12-19T15:00Z"
+    "valid": "2026-12-19T19:00Z"
    },
    "kb": {
-    "change24": 0.8,
-    "hpa": 1014.4,
-    "rain24": 7.6,
+    "change24": 0.9,
+    "hpa": 1012.5,
+    "rain24": 8.4,
     "rainmax": 0.7,
-    "valid": "2026-12-19T15:00Z"
+    "valid": "2026-12-19T19:00Z"
    },
    "kk": {
-    "change24": 1.0,
-    "hpa": 1012.2,
+    "change24": 0.3,
+    "hpa": 1010.3,
     "rain24": 1.7,
     "rainmax": 0.5,
-    "valid": "2026-12-19T15:00Z"
+    "valid": "2026-12-19T19:00Z"
    },
    "kl": {
-    "change24": 1.8,
-    "hpa": 1015.2,
-    "rain24": 18.9,
+    "change24": 0.9,
+    "hpa": 1012.7,
+    "rain24": 17.9,
     "rainmax": 2.7,
-    "valid": "2026-12-19T15:00Z"
+    "valid": "2026-12-19T19:00Z"
    },
    "kt": {
-    "change24": 0.6,
-    "hpa": 1014.3,
-    "rain24": 4.6,
+    "change24": 1.2,
+    "hpa": 1012.5,
+    "rain24": 6.0,
     "rainmax": 0.6,
-    "valid": "2026-12-19T15:00Z"
+    "valid": "2026-12-19T19:00Z"
    },
    "kuantan": {
-    "change24": 0.6,
-    "hpa": 1014.1,
-    "rain24": 13.8,
-    "rainmax": 2.4,
-    "valid": "2026-12-19T15:00Z"
+    "change24": 1.3,
+    "hpa": 1012.2,
+    "rain24": 6.4,
+    "rainmax": 0.7,
+    "valid": "2026-12-19T19:00Z"
    },
    "kuching": {
-    "change24": 1.4,
-    "hpa": 1013.4,
+    "change24": -0.5,
+    "hpa": 1010.6,
     "rain24": 15.2,
     "rainmax": 3.9,
-    "valid": "2026-12-19T15:00Z"
+    "valid": "2026-12-19T19:00Z"
    },
    "manila": {
-    "change24": -0.2,
-    "hpa": 1014.7,
+    "change24": -0.4,
+    "hpa": 1013.5,
     "rain24": 0.0,
     "rainmax": 0.0,
-    "valid": "2026-12-19T15:00Z"
+    "valid": "2026-12-19T19:00Z"
    },
    "melaka": {
-    "change24": 1.6,
-    "hpa": 1014.2,
-    "rain24": 11.7,
+    "change24": 1.2,
+    "hpa": 1012.2,
+    "rain24": 9.2,
     "rainmax": 1.6,
-    "valid": "2026-12-19T15:00Z"
+    "valid": "2026-12-19T19:00Z"
    },
    "miri": {
-    "change24": 0.8,
-    "hpa": 1012.4,
-    "rain24": 1.3,
+    "change24": 0.3,
+    "hpa": 1010.5,
+    "rain24": 1.6,
     "rainmax": 0.3,
-    "valid": "2026-12-19T15:00Z"
+    "valid": "2026-12-19T19:00Z"
    },
    "naha": {
-    "change24": -3.1,
-    "hpa": 1015.5,
-    "rain24": 18.8,
+    "change24": -5.4,
+    "hpa": 1013.0,
+    "rain24": 15.1,
     "rainmax": 2.7,
-    "valid": "2026-12-19T15:00Z"
+    "valid": "2026-12-19T19:00Z"
    },
    "penang": {
-    "change24": 0.2,
-    "hpa": 1013.7,
-    "rain24": 13.8,
+    "change24": 0.6,
+    "hpa": 1011.8,
+    "rain24": 13.7,
     "rainmax": 3.0,
-    "valid": "2026-12-19T15:00Z"
+    "valid": "2026-12-19T19:00Z"
    },
    "raub": {
-    "change24": 0.7,
-    "hpa": 1016.6,
-    "rain24": 8.3,
+    "change24": 0.5,
+    "hpa": 1014.5,
+    "rain24": 8.4,
     "rainmax": 1.1,
-    "valid": "2026-12-19T15:00Z"
+    "valid": "2026-12-19T19:00Z"
    },
    "sandakan": {
-    "change24": 0.7,
-    "hpa": 1012.6,
-    "rain24": 2.1,
+    "change24": 0.1,
+    "hpa": 1010.7,
+    "rain24": 2.6,
     "rainmax": 0.2,
-    "valid": "2026-12-19T15:00Z"
+    "valid": "2026-12-19T19:00Z"
    },
    "sanya": {
-    "change24": 1.6,
-    "hpa": 1018.7,
-    "rain24": 7.6,
-    "rainmax": 1.4,
-    "valid": "2026-12-19T15:00Z"
+    "change24": 2.2,
+    "hpa": 1018.0,
+    "rain24": 2.9,
+    "rainmax": 0.5,
+    "valid": "2026-12-19T19:00Z"
    },
    "seremban": {
-    "change24": 1.5,
-    "hpa": 1014.8,
+    "change24": 1.0,
+    "hpa": 1012.8,
     "rain24": 10.5,
     "rainmax": 1.1,
-    "valid": "2026-12-19T15:00Z"
+    "valid": "2026-12-19T19:00Z"
    },
    "sibu": {
-    "change24": 1.1,
-    "hpa": 1013.2,
+    "change24": 0.2,
+    "hpa": 1010.9,
     "rain24": 2.9,
     "rainmax": 0.7,
-    "valid": "2026-12-19T15:00Z"
+    "valid": "2026-12-19T19:00Z"
    },
    "taipei": {
-    "change24": -0.7,
-    "hpa": 1021.2,
-    "rain24": 16.3,
-    "rainmax": 2.4,
-    "valid": "2026-12-19T15:00Z"
+    "change24": 1.9,
+    "hpa": 1023.0,
+    "rain24": 8.1,
+    "rainmax": 1.0,
+    "valid": "2026-12-19T19:00Z"
    },
    "tawau": {
-    "change24": 0.8,
-    "hpa": 1012.5,
+    "change24": 0.5,
+    "hpa": 1010.6,
     "rain24": 1.1,
     "rainmax": 0.2,
-    "valid": "2026-12-19T15:00Z"
+    "valid": "2026-12-19T19:00Z"
    },
    "tokyo": {
-    "change24": 0.4,
-    "hpa": 1021.9,
-    "rain24": 22.5,
+    "change24": -0.7,
+    "hpa": 1020.9,
+    "rain24": 23.7,
     "rainmax": 2.3,
-    "valid": "2026-12-19T15:00Z"
+    "valid": "2026-12-19T19:00Z"
    },
    "triang": {
-    "change24": 1.2,
-    "hpa": 1014.4,
-    "rain24": 8.5,
+    "change24": 0.9,
+    "hpa": 1012.3,
+    "rain24": 6.4,
     "rainmax": 1.2,
-    "valid": "2026-12-19T15:00Z"
+    "valid": "2026-12-19T19:00Z"
    }
   },
-  "time": "2026-12-19T15:17Z"
+  "time": "2026-12-19T19:19Z"
  },
  "source": "Japan Meteorological Agency — RSMC Tokyo Typhoon Center",
  "source_url": "https://www.jma.go.jp/bosai/map.html#contents=typhoon",
  "squall": {
   "app_url": "https://stanleywoosweeleong.github.io/SumatraSquall/",
-  "at": "2026-12-19T15:18:23Z",
+  "at": "2026-12-19T19:19:30Z",
   "empty": [],
   "levels": [
    [
@@ -1707,11 +1705,11 @@
   "lat": 15.0,
   "level": "925hPa",
   "model": "ecmwf_ifs025",
-  "now": 2.0,
+  "now": 2.6,
   "ref": "Chang, Harr & Chen (2005), Monthly Weather Review 133",
   "step": 0.5,
   "threshold": 8.0,
-  "time": "2026-12-19T15:18Z",
+  "time": "2026-12-19T19:19Z",
   "w": 110.0
  },
  "wind_averaging": "10-minute sustained"
